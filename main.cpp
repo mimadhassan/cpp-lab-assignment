@@ -7,6 +7,6 @@ int main() {
 
     cout << "Student Marks: " << marks;
     cout << "Git Practical Exam Preparation" << endl;
-
+cout << "Updated from GitHub" << endl;
     return 0;
 }
